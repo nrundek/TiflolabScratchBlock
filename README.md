@@ -1,10 +1,24 @@
-# AccessibleBlocks
+# TiflolabScratchBlock
+
+Accessible Scratch project editor for Windows, built for blind children and other screen reader users. Build, run and hear .sb3 projects using only the keyboard.
+
+**Verzija:** 1.4
+
+## Šta je novo
+
+# Tiflolab_ScratchBlocks
 
 An accessible editor for [Scratch](https://scratch.mit.edu) projects on Windows. It is made for blind children and anyone else who works with a keyboard and a screen reader.
 
-In AccessibleBlocks, a project is a list of blocks in a standard Windows tree. You build it with the keyboard, run it inside the program, and read and hear what happens on the stage. Projects are saved as regular `.sb3` files and open in Scratch 3.
+In Tiflolab_ScratchBlocks, a project is a list of blocks in a standard Windows tree. You build it with the keyboard, run it inside the program, and read and hear what happens on the stage. Projects are saved as regular `.sb3` files and open in Scratch 3.
 
-**[Download AccessibleBlocks 1.3 for Windows](https://tiflolab.eu/wp-content/uploads/2026/12/AccessibleBlock/AccessibleBlocks-1.3-setup.exe)** (5 MB)
+Publisher: [Tiflolab](https://tiflolab.eu)
+
+**[Download Tiflolab_ScratchBlocks 1.4 for Windows](https://tiflolab.eu/wp-content/uploads/2026/12/AccessibleBlock/Tiflolab_ScratchBlocks.zip)** (ZIP, 5 MB)
+
+## What's new in 1.4
+
+- The program, previously called AccessibleBlocks, is now called Tiflolab_ScratchBlocks. The new version replaces the old one and keeps its settings. Projects in the old AccessibleBlocks folder in Documents stay where they are.
 
 ## What's new in 1.3
 
@@ -20,7 +34,7 @@ In AccessibleBlocks, a project is a list of blocks in a standard Windows tree. Y
 - **All the standard block categories** and custom blocks, plus the extensions Music, Pen, Video Sensing, Text to Speech, Translate and Makey Makey.
 - **Quick block search.** Type part of a block's name instead of looking through a palette.
 - **Sprites, backdrops and sounds** from the library of the installed Scratch app or from your own files, and sprites from simple shapes.
-- **Example projects** are copied to the AccessibleBlocks folder in your Documents, where students can change them freely.
+- **Example projects** are copied to the Tiflolab_ScratchBlocks folder in your Documents, where students can change them freely.
 - **Keeps what it does not know.** Unsupported blocks in a project are preserved when you save.
 - **English and Croatian** interface and block names.
 
@@ -33,11 +47,11 @@ In AccessibleBlocks, a project is a list of blocks in a standard Windows tree. Y
 | Microsoft Edge WebView2 Runtime | Running projects. Building and saving work without it. |
 | Scratch 3 from the Microsoft Store (optional) | The library of sprites, backdrops and sounds, and opening projects in Scratch |
 
-AccessibleBlocks checks for WebView2 and Scratch when it starts and offers to get them. Installing AccessibleBlocks itself does not need an administrator password.
+Tiflolab_ScratchBlocks checks for WebView2 and Scratch when it starts and offers to get them. Installing Tiflolab_ScratchBlocks itself does not need an administrator password.
 
 ## Your first project
 
-1. Start AccessibleBlocks. A new project opens with an empty stage and no sprites.
+1. Start Tiflolab_ScratchBlocks. A new project opens with an empty stage and no sprites.
 2. Add a sprite with `Ctrl+L` (Scratch library) or `Ctrl+Shift+L` (shape), then press `Ctrl+2` to go to its scripts.
 3. Press `Ctrl+J` for a new script and choose when it runs: type "flag" and press `Enter`.
 4. Press `Ctrl+B` to add a block, type "move steps" and press `Enter`. Type 50 and press `Enter`.
@@ -78,7 +92,7 @@ The complete instructions are in [HELP.txt](HELP.txt), and in Croatian in [UPUTE
 
 ## Privacy
 
-AccessibleBlocks sends nothing about you or your projects when it checks for updates, and it checks only when you ask it to. The Text to Speech and Translate extensions need the internet: when a project uses them, the text goes to the online services behind those extensions.
+Tiflolab_ScratchBlocks sends nothing about you or your projects when it checks for updates, and it checks only when you ask it to. The Text to Speech and Translate extensions need the internet: when a project uses them, the text goes to the online services behind those extensions.
 
 ## Building from source
 
@@ -103,14 +117,27 @@ Names and comments in the source are in Croatian. Development notes, also in Cro
 
 ## License
 
-AccessibleBlocks' own code is released under the [MIT License](LICENSE). Copyright © 2026 Tiflolab. The third-party components keep their own licenses.
+Tiflolab_ScratchBlocks' own code is released under the [MIT License](LICENSE). Copyright © 2026 Tiflolab. The third-party components keep their own licenses.
 
 ## Third-party software
 
-AccessibleBlocks includes scratch-vm, scratch-render, scratch-audio and scratch-storage, in versions published under the BSD 3-Clause license, and Microsoft Edge WebView2 libraries. Their licenses, and those of the packages they contain, are in the [licence](licence) folder. Scratch sprites and sounds are not included; they are read from the installed Scratch app.
+Tiflolab_ScratchBlocks includes scratch-vm, scratch-render, scratch-audio and scratch-storage, in versions published under the BSD 3-Clause license, and Microsoft Edge WebView2 libraries. Their licenses, and those of the packages they contain, are in the [licence](licence) folder. Scratch sprites and sounds are not included; they are read from the installed Scratch app.
 
-Scratch is a project of the Scratch Foundation. AccessibleBlocks is not made, endorsed or supported by the Scratch Foundation.
+Scratch is a project of the Scratch Foundation. Tiflolab_ScratchBlocks is not made, endorsed or supported by the Scratch Foundation.
 
 ## Contact
 
-AccessibleBlocks is made by [Tiflolab](https://tiflolab.eu).
+Tiflolab_ScratchBlocks is made by [Tiflolab](https://tiflolab.eu).
+
+
+## Preuzimanje
+
+- [Preuzmi Tiflolab_ScratchBlocks-1.4-setup.exe](https://github.com/nrundek/TiflolabScratchBlock/releases/download/v1.4/Tiflolab_ScratchBlocks-1.4-setup.exe)
+- [Stranica izdanja (Release)](https://github.com/nrundek/TiflolabScratchBlock/releases/tag/v1.4)
+
+## Slike aplikacije
+
+![Slika aplikacije 1](screenshots/Tiflolab_ScratchBlocks-1.4-snimka.png)
+
+---
+*Objavljeno pomoću programa GH Programs.*
